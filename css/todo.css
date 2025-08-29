@@ -1,0 +1,31 @@
+#root {
+    display: flex;
+    width: 280px;
+    flex-direction: row;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 15px;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+ul > li {
+    display: flex;
+}
+
+.fa-xmark {
+    margin-left: auto;
+    cursor: pointer;
+}
+.complete {
+    text-decoration: line-through;
+}
+.total {
+    display: flex;
+    gap: 15px;
+}

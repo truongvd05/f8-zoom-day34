@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="../css/reset.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        />
+        <link rel="stylesheet" href="../css/counter.css" />
+    </head>
+    <body>
+        <div id="root"></div>
+        <script
+            crossorigin
+            src="https://unpkg.com/react@18/umd/react.development.js"
+        ></script>
+        <script
+            crossorigin
+            src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+        ></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+        <script type="text/babel">
+            function Counter() {
+                const [value, setValue] = React.useState(0);
+                return (
+                    <>
+                        <div
+                            className="value"
+                            style={{
+                                color:
+                                    value > 0
+                                        ? "green"
+                                        : value < 0
+                                        ? "red"
+                                        : "gray",
+                            }}
+                        >
+                            {value}
+                        </div>
+                        <div>
+                            {value > 0
+                                ? "dương"
+                                : value < 0
+                                ? "âm"
+                                : "bằng không"}
+                        </div>
+                        <div className="list">
+                            <button onClick={() => setValue(value + 1)}>
+                                InCrease
+                            </button>
+                            <button onClick={() => setValue(value - 1)}>
+                                reduce
+                            </button>
+                            <button onClick={() => setValue(0)}>reset</button>
+                        </div>
+                    </>
+                );
+            }
+            const app = (
+                <>
+                    <h1>conter</h1>
+                    <Counter />
+                </>
+            );
+            const root = ReactDOM.createRoot(document.getElementById("root"));
+            root.render(app);
+        </script>
+    </body>
+</html>
